@@ -1,5 +1,11 @@
 # PairCode — Real-Time Collaborative Code Editor
 
+**🔴 Live demo:** https://paircode-drab.vercel.app
+
+*(Note: the backend runs on Render's free tier, which spins down after inactivity — the first load may take 30–50 seconds to wake up.)*
+
+![PairCode screenshot](./screenshot.png)
+
 Multiple people editing the same file at once, with live cursors, presence,
 and in-room chat — built with React, TypeScript, Node/Express, Socket.io,
 Yjs, and MongoDB.
